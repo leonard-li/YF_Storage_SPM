@@ -22,7 +22,7 @@ let package = Package(
         .target(
             name: "YF_Storage_Target",
             dependencies: [
-                "YF_Storage_Binary"
+                "YF_Storage_Binary",
                 .product(name: "YF_Auth", package: "YF_Auth_SPM")
             ]
         ),
